@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aqui é onde a aba será nomeada no navegador!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>UM SITE POKEMON</h1>
+    <p>apenaaas um site de pokemon, com as cores da pokebola!</p>
+    <h2>pokemons iniciais</h2>
+             <ul>
+                   <li>charmander</li>
+                   <li>bubassaur</li>
+                   <li>squirtle</li>
+             </ul>
+     <img src="pikachu surpreso.png" alt="pikachu surpreso meme">
+
+     <iframe width="1009" height="568" src="https://www.youtube.com/embed/kMLrMAf9ajA" title="7 DETALHES MISTERIOSOS POKÉMON QUE VOCÊ NUNCA PERCEBEU!!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+</html>
